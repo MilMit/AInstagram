@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "project": "AInstagram",
+  "publisher": "MilMit",
+  "version": "11.1",
+  "base_version": "456.0.0.53.78",
+  "minimum_android": "9.0",
+  "product_url": "https://milmit.net/product/advanced-instagram/",
+  "download_page_url": "https://milmit.net/free-download/?mmfd_product=77065",
+  "icon_url": "https://milmit.net/wp-content/uploads/2026/12/MilMit-Instagram-launcher-icon-512.png",
+  "distribution": "external_website",
+  "variants": [
+    {
+      "id": "clone-arm64",
+      "edition": "Clone",
+      "abi": "arm64-v8a",
+      "package_name": "com.milmitinsta.android",
+      "size_mb": 171.4,
+      "recommended": true,
+      "file_type": "APK",
+      "download_page_url": "https://milmit.net/free-download/?mmfd_product=77065"
+    },
+    {
+      "id": "clone-armv7",
+      "edition": "Clone",
+      "abi": "armeabi-v7a",
+      "package_name": "com.milmitinsta.android",
+      "size_mb": 174.7,
+      "file_type": "APK",
+      "download_page_url": "https://milmit.net/free-download/?mmfd_product=77065"
+    },
+    {
+      "id": "original-arm64",
+      "edition": "Original package",
+      "abi": "arm64-v8a",
+      "package_name": "com.instagram.android",
+      "size_mb": 171,
+      "file_type": "APK",
+      "download_page_url": "https://milmit.net/free-download/?mmfd_product=77065"
+    },
+    {
+      "id": "original-armv7",
+      "edition": "Original package",
+      "abi": "armeabi-v7a",
+      "package_name": "com.instagram.android",
+      "size_mb": 174,
+      "file_type": "APK",
+      "download_page_url": "https://milmit.net/free-download/?mmfd_product=77065"
+    }
+  ],
+  "screenshots": [
+    {
+      "label": "MilMit Hub",
+      "url": "https://milmit.net/wp-content/uploads/2026/12/07-milmit-hub-scaled.png"
+    },
+    {
+      "label": "Profile Studio",
+      "url": "https://milmit.net/wp-content/uploads/2026/12/16-profile-studio-scaled.png"
+    },
+    {
+      "label": "Direct Studio",
+      "url": "https://milmit.net/wp-content/uploads/2026/12/14-direct-studio-scaled.png"
+    },
+    {
+      "label": "Story Studio",
+      "url": "https://milmit.net/wp-content/uploads/2026/12/15-story-studio-scaled.png"
+    },
+    {
+      "label": "Reels Studio",
+      "url": "https://milmit.net/wp-content/uploads/2026/12/12-reels-studio-scaled.png"
+    },
+    {
+      "label": "Theme Studio",
+      "url": "https://milmit.net/wp-content/uploads/2026/12/09-theme-studio-scaled.png"
+    },
+    {
+      "label": "Media download",
+      "url": "https://milmit.net/wp-content/uploads/2026/12/08-media-download-options-scaled.png"
+    },
+    {
+      "label": "Privacy & media",
+      "url": "https://milmit.net/wp-content/uploads/2026/12/10-privacy-media-scaled.png"
+    },
+    {
+      "label": "Performance",
+      "url": "https://milmit.net/wp-content/uploads/2026/12/11-performance-engine-scaled.png"
+    },
+    {
+      "label": "Gesture Studio",
+      "url": "https://milmit.net/wp-content/uploads/2026/12/13-gesture-studio-scaled.png"
+    },
+    {
+      "label": "Post Studio",
+      "url": "https://milmit.net/wp-content/uploads/2026/12/17-post-studio-scaled.png"
+    },
+    {
+      "label": "Ghost / direct privacy",
+      "url": "https://milmit.net/wp-content/uploads/2026/12/18-ghost-direct-privacy-scaled.png"
+    },
+    {
+      "label": "Ad / tracking settings",
+      "url": "https://milmit.net/wp-content/uploads/2026/12/19-adblock-tracking-scaled.png"
+    },
+    {
+      "label": "About & backup",
+      "url": "https://milmit.net/wp-content/uploads/2026/12/20-about-backup-scaled.png"
+    },
+    {
+      "label": "Profile",
+      "url": "https://milmit.net/wp-content/uploads/2026/12/06-profile-scaled.png"
+    },
+    {
+      "label": "Stories",
+      "url": "https://milmit.net/wp-content/uploads/2026/12/04-stories-scaled.png"
+    },
+    {
+      "label": "Explore",
+      "url": "https://milmit.net/wp-content/uploads/2026/12/03-explore-scaled.png"
+    },
+    {
+      "label": "Reels",
+      "url": "https://milmit.net/wp-content/uploads/2026/12/02-reels-scaled.png"
+    },
+    {
+      "label": "Direct inbox",
+      "url": "https://milmit.net/wp-content/uploads/2026/12/05-direct-inbox-scaled.png"
+    }
+  ],
+  "note": "The download center requires selecting the desired APK. Listed sizes are from the product page; no binary hash or signature has been independently verified."
+}
